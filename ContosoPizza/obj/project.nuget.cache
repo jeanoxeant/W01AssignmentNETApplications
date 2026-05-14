@@ -1,0 +1,11 @@
+{
+  "version": 2,
+  "dgSpecHash": "GUZsWl+2lFE=",
+  "success": true,
+  "projectFilePath": "C:\\Users\\Desse\\OneDrive\\Desktop\\BYUI-Professional Studies BS\\Terms2026\\Term3\\CSE325-.NET Software Development\\Week01\\ContosoPizza\\ContosoPizza.csproj",
+  "expectedPackageFiles": [
+    "C:\\Users\\Desse\\.nuget\\packages\\microsoft.aspnetcore.openapi\\11.0.0-preview.3.26207.106\\microsoft.aspnetcore.openapi.11.0.0-preview.3.26207.106.nupkg.sha512",
+    "C:\\Users\\Desse\\.nuget\\packages\\microsoft.openapi\\3.3.1\\microsoft.openapi.3.3.1.nupkg.sha512"
+  ],
+  "logs": []
+}
